@@ -1,4 +1,4 @@
-const db = require('../db');
+const db = require('./db')
 
 const AnalyticsService = {
     // Helper to run query as Promise
@@ -234,3 +234,4 @@ const AnalyticsService = {
 };
 
 module.exports = AnalyticsService;
+
