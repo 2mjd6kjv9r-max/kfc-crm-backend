@@ -1,4 +1,4 @@
-const db = require('../db');
+const db = require('./db');
 
 const AutomationEngine = require('./automation_engine');
 
@@ -103,3 +103,4 @@ const CrudService = {
 };
 
 module.exports = CrudService;
+
