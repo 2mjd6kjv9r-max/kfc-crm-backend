@@ -1,4 +1,4 @@
-const db = require('../db');
+const db = require('./db');
 
 const AutomationEngine = {
     // Run SQL helper
@@ -58,3 +58,4 @@ const AutomationEngine = {
 };
 
 module.exports = AutomationEngine;
+
