@@ -1,4 +1,4 @@
-const db = require('../db');
+const db = require('./db');
 
 const LifecycleService = {
     run: (sql, params = []) => {
@@ -72,3 +72,4 @@ const LifecycleService = {
 };
 
 module.exports = LifecycleService;
+
