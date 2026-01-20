@@ -2,9 +2,9 @@ const express = require('express');
 const cors = require('cors');
 const bodyParser = require('body-parser');
 const db = require('./db');
-const AnalyticsService = require('./services/analytics');
-const CrudService = require('./services/crud');
-const LifecycleService = require('./services/lifecycle');
+const AnalyticsService = require('./analytics');
+const CrudService = require('./crud');
+const LifecycleService = require('./lifecycle');
 
 const app = express();
 app.use(cors());
@@ -215,3 +215,4 @@ app.delete('/api/segments/:id', (req, res) => {
 app.listen(PORT, () => {
     console.log(`Enterprise CRM Backend running on http://localhost:${PORT}`);
 });
+
